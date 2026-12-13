@@ -1,0 +1,6 @@
+app_backup.py
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
